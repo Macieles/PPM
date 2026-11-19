@@ -12,15 +12,18 @@ http://181.209.80.115:8000/play/tv_publica_hd
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-A24.png?raw=true" group-title="Noticias",A24 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/a24.stream/playlist.m3u8
+http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/a24.playlist.m3u8
 http://45.134.141.161:2200/ARG/A24/index.m3u8
 
 #EXTINF:-1 tvg-id="America.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-America.png?raw=true" tvg-country="AR" group-title="Argentina",América TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
+http://190.7.19.206:8098/play/a0ou/index.m3u8
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="ElNueve.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Nueve.png?raw=true" group-title="Argentina",El Nueve 
-http://181.209.80.115:8000/play/el_nueve_hd
+http://181.115.239.66:8000/play/a00k/index.m3u8
 http://45.188.229.33:8000/play/a1a5/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-TN.png?raw=true" título del grupo="Noticias",TN  
@@ -34,10 +37,11 @@ http://liketv.pro/live/alerua5897/24681012/84.ts
 http://latinostream.xyz/live/L20260704/L20260704/748228.ts
 
 #EXTINF:-1 tvg-name="CronicaTV.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Cronica.png?raw=true" tvg-id="CronicaTV.ar" group-title="Noticias",Crónica TV 
-http://latinostream.xyz/live/L20260704/L20260704/782159.ts
+http://latinostream.xyz:8080/live/L20260704/L20260704/782159.ts
 
 #EXTINF:-1 tvg-id="C5N.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-C5N.png?raw=true" group-title="Noticias",C5N 
 #EXTVLCOPT:network-caching=1000
+http://45.134.141.161:80/ARG/C5N/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/782154.ts
 
 
@@ -59,6 +63,7 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/751993.ts
 
 #EXTINF:-1 tvg-id="AdultSwim.uy" tvg-logo="https://www.pngall.com/wp-content/uploads/13/Adult-Swim-Logo-PNG.png" group-title="Caricaturas",Adult Swim 
 #EXTVLCOPT:network-caching=1000
+http://138.59.227.20:8000/play/a08d/index.m3u8?hls
 http://45.188.229.33:8000/play/a1dp/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="A3Cine.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png" group-title="Cine", A3CINE
@@ -343,6 +348,7 @@ http://latinostream.xyz/live/L20260704/L20260704/769411.ts
 http://go.iptvhn.net:25461/live/5794/57942022/2461.ts
 
 #EXTINF:-1 tvg-id="UniversalComedy.uy" tvg-logo="https://universalplus.com/files/channels/172050409.png" group-title="Cine",Universal Comedy
+http://45.5.117.99:8000/play/a0i5/index.m3u8
 http://45.181.120.65:9087/play/a0f9/index.m3u8?PlaylistM3UCL
 http://latinostream.xyz/live/L20260704/L20260704/769214.ts
  
@@ -381,8 +387,9 @@ http://181.209.80.115:8000/play/warner_channel_hd
 http://go.iptvhn.net:25461/live/5794/57942022/1320.ts
 
 #EXTINF:-1 tvg-id="TLNovelas.ar" tvg-logo="https://i.postimg.cc/Hcd31vF5/Tlnovelas.png", TL novelas
-http://liketv.pro/live/alerua5897/24681012/17404.ts
 http://go.iptvhn.net:25461/live/5794/57942022/2509.ts
+http://liketv.pro/live/alerua5897/24681012/17404.ts
+
 
 
 
