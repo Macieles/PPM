@@ -19,9 +19,9 @@ http://45.134.141.161:2200/ARG/A24/index.m3u8
 #EXTINF:-1 tvg-id="America.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-America.png?raw=true" tvg-country="AR" group-title="Argentina",América TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
+http://45.188.229.33:8000/play/a1a4/index.m3u8?hls
 http://190.7.19.197:9000/play/a03b/index.m3u8
 http://190.7.19.206:8098/play/a0ou/index.m3u8
-https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="ElNueve.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Nueve.png?raw=true" group-title="Argentina",El Nueve 
 http://181.115.239.66:8000/play/a00k/index.m3u8
@@ -50,6 +50,7 @@ http://latinostream.xyz/live/L20260704/L20260704/782154.ts
 
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Telefe.png?raw=true" group-title="Argentina",Telefe HD 
+http://190.7.19.197:9000/play/a059/index.m3u8
 http://45.188.229.33:8000/play/a1dm/index.m3u8?hls
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
@@ -146,6 +147,7 @@ http://45.5.117.99:8000/play/a00c/index.m3u8
 http://45.5.117.99:8000/play/a0l5/index.m3u8
  
 #EXTINF:-1 tvg-id="HBOMundi.ar" tvg-logo="https://www.codice.tv/wp-content/uploads/2022/04/hbo-mundi1.png" group-title="Cine",HBO Mundi 
+http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTE5IExBVDogSEJPIE11bmRp&t=p&f=.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769183.ts
  
 #EXTINF:-1 tvg-id="HBOPlus.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOPlus.png?raw=true" título del grupo="Cine",HBO Plus
@@ -162,6 +164,7 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/782179.ts
 
  
 #EXTINF:-1 tvg-id="HBOXtreme.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOXtreme.png?raw=true" group-title="Cine",HBO Xtreme
+http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTIzIExBVDogSEJPIFh0cmVtZQ==&t=p&f=.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/1290.ts
 
