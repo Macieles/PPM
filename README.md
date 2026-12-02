@@ -115,7 +115,8 @@ http://190.7.19.197:232/play/a094/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-Cinecanal.png?raw=true" group-title="Cine",CineCanal 
 http://181.209.38.115:8000/play/a00w/index.m3u8
 
-#EXTINF:-1 tvg-id="CINEMAX.mx" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine",Cinemax 
+#EXTINF:-1 tvg-id="CINEMAX.ar" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine",Cinemax 
+https://joy.nx-pc.edge-apps.net/hls/al2ac-boi6d-kl95l-3n20j_720p/index.m3u8
 http://45.134.141.161:2200/ARG/Cinemax_HD/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769168.ts
 
@@ -241,6 +242,7 @@ http://38.199.5.160:8000/play/a09q/index.m3u8
 
 
 #EXTINF:-1 tvg-id="Espn.ar" tvg-logo="https://1000logos.net/wp-content/uploads/2021/05/ESPN-logo.png" group-title="Deportes",ESPN 1 
+http://190.7.19.206:8098/play/a0oz/index.m3u8
 http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/782198.ts
  
@@ -257,13 +259,16 @@ http://45.188.229.33:8000/play/a1dg/index.m3u8?hls
 http://latinostream.xyz/live/L20260704/L20260704/782206.ts
   
 #EXTINF:-1 tvg-id="ESPN5.uy" tvg-logo="https://americancable.ec/wp-content/uploads/2024/04/logo-espn5.png" group-title="Deportes",ESPN 5 
+http://191.97.49.82:8001/play/a00a/index.m3u8
 http://191.97.49.82:8001/play/a002/index.m3u8
  
 #EXTINF:-1 tvg-id="ESPN6.uy" tvg-logo="https://televvd.com/wp-content/uploads/2024/02/TODOS_2024_ESPN-6.png" group-title="Deportes",ESPN 6  
+http://191.97.49.82:8001/play/a00b/index.m3u8
 http://hls1.sua.tv:80/live/espnextrafhd/s.m3u8
 http://181.224.255.210:8001/play/a0eq/index.m3u8
  
 #EXTINF:-1 tvg-id="ESPN7.uy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7f/ESPN_7_logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Deportes",ESPN 7 
+http://191.97.49.82:8001/play/a00c/index.m3u8
 http://181.78.12.119:16123/play/ch20/index.m3u8
  
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium 
@@ -334,6 +339,7 @@ http://liketv.pro/live/alerua5897/24681012/870640.ts
  
  
 #EXTINF:-1 tvg-id="Space.ar" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="Cine",Space 
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/SpaceHD.stream/playlist.m3u8
 http://158.172.155.130:8000/play/a00o/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769260.ts
  
