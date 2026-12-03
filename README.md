@@ -145,6 +145,7 @@ http://179.1.146.22:8000/play/a0bo/index.m3u8
 http://45.5.117.99:8000/play/a00c/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOFamily.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOFamiliy.png?raw=true" group-title="Cine",HBO Family 
+http://38.210.3.64:8090/play/a0h5/index.m3u8?hls
 http://45.5.117.99:8000/play/a0l5/index.m3u8
  
 #EXTINF:-1 tvg-id="HBOMundi.ar" tvg-logo="https://www.codice.tv/wp-content/uploads/2022/04/hbo-mundi1.png" group-title="Cine",HBO Mundi 
