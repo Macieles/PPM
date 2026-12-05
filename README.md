@@ -157,6 +157,7 @@ http://go.iptvhn.net:25461/live/5794/57942022/1289.ts
 http://45.5.117.99:8000/play/a0l4/index.m3u8
  
 #EXTINF:-1 tvg-id="HBOPop.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOPop.png?raw=true" group-title="Cine",HBO POP 
+http://190.108.83.69:8000/play/a03k/index.m3u8
 http://191.97.14.162:8000/play/a017/index.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769096.ts
  
@@ -166,8 +167,8 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/782179.ts
 
  
 #EXTINF:-1 tvg-id="HBOXtreme.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOXtreme.png?raw=true" group-title="Cine",HBO Xtreme
+http://181.119.177.253:8000/play/a011/index.m3u8
 http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTIzIExBVDogSEJPIFh0cmVtZQ==&t=p&f=.m3u8
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/1290.ts
 
 #EXTINF:-1 tvg-id="MTV.ar" tvg-logo="https://1000marcas.net/wp-content/uploads/2021/10/logo-MTV.png" tvg-language="Spanish" group-title="General",MTV 
@@ -334,9 +335,11 @@ http://158.172.155.130:8000/play/a00a/index.m3u8
  
 
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/Sony_Channel_2023.png/revision/latest?cb=20230828233601&path-prefix=es" group-title="Cine",Sony Channel 
+http://190.7.19.197:9000/play/a01g/index.m3u8
 http://45.188.229.33:8000/play/a1ah/index.m3u8?hls
  
 #EXTINF:-1 tvg-id="SonyMovies.uy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/Sony_Movies_2019_DOG.png/revision/latest/scale-to-width-down/250?cb=20190917082944" group-title="Cine",Sony Movies 
+http://190.7.19.197:9000/play/a01i/index.m3u8
 http://190.121.140.222:8081/SONY-MOVIES/index.m3u8
 http://liketv.pro/live/alerua5897/24681012/870640.ts
  
@@ -367,8 +370,6 @@ http://181.209.38.115:8000/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="TNTSeries.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-TNTSeries.png?raw=true" group-title="Cine",TNT Series 
 http://181.209.38.115:8000/play/a034/index.m3u8?hls
 http://138.121.113.213:8001/play/a08c
-
-
 
  
 #EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StudioUniversal.png?raw=true" group-title="General",Studio Universal 🇦🇷 
