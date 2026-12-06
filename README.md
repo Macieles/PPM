@@ -374,6 +374,7 @@ http://138.121.113.213:8001/play/a08c
 
  
 #EXTINF:-1 tvg-id="StudioUniversal.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StudioUniversal.png?raw=true" group-title="General",Studio Universal 🇦🇷 
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/968.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/3376.ts
 http://latinostream.xyz/live/L20260704/L20260704/769411.ts
 
