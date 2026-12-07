@@ -355,6 +355,7 @@ http://158.172.155.130:8000/play/a00o/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769260.ts
  
 #EXTINF:-1 tvg-id="StarChannel.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StarChannel.png?raw=true" group-title="General",Star Channel 
+http://190.7.19.206:8098/play/a0ny/index.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/1292.ts
 
 
@@ -422,6 +423,7 @@ http://138.59.227.20:8000/play/a066/index.m3u8
 
 
 #EXTINF:-1 tvg-id="Warner.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7fd4294a19e2a1b673695231bed11c419fe05c7c/icons/05-Warner.png?raw=true" group-title="General",Warner Channel
+http://190.7.19.197:9000/play/a01h/index.m3u8
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Warner/playlist.m3u8
 http://181.209.80.115:8000/play/warner_channel_hd
  
