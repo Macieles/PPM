@@ -275,7 +275,8 @@ http://181.224.255.210:8001/play/a0eq/index.m3u8
 http://191.97.49.82:8001/play/a00c/index.m3u8
 http://181.78.12.119:16123/play/ch20/index.m3u8
  
-#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium 
+#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium
+http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
 http://45.188.229.33:8000/play/a1di/index.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8
  
@@ -298,7 +299,7 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes",TNT Sports Premium 🇦🇷
-http://cdn-zapster-ros.trapemn.tv:1935/CD-latam2135/TNT_SPORTS_HD/playlist.m3u8
+http://190.7.19.197:9000/play/a037/index.m3u8
 http://138.59.227.20:8000/play/a06z/index.m3u8?hls
 http://190.128.214.127:64333/play/a03c/index.m3u8
 
