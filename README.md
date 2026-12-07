@@ -6,13 +6,13 @@ http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/LaNacionPlusHD.stream/playlist.m
 http://latinostream.xyz/live/L20260704/L20260704/782150.ts
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://88producciones.com.ar/wp-content/uploads/2021/07/88Prensa_logos-TVPublica2.png" group-title="Argentina",TV Pública 
+http://190.7.19.197:9000/play/a03c/index.m3u8
 http://177.53.153.207:8000/play/a00h/index.m3u8
-http://181.209.80.115:8000/play/tv_publica_hd
+
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-A24.png?raw=true" group-title="Noticias",A24 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/a24.stream/playlist.m3u8
 http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/a24.playlist.m3u8
 http://45.134.141.161:2200/ARG/A24/index.m3u8
 
@@ -30,12 +30,12 @@ http://45.188.229.33:8000/play/a1a5/index.m3u8?hls
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-TN.png?raw=true" título del grupo="Noticias",TN  
 #EXTVLCOPT:http-referrer=https://tn.com.ar/envivo/24hs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://190.7.19.206:8098/play/a0ox/index.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/zapster/tn-new.stream/playlist.m3u8
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
  
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece 
 #EXTVLCOPT:http-referrer=https://vodgc.net
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/ElTreceHD.stream/playlist.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/eltrece.playlist.m3u8
 http://liketv.pro/live/alerua5897/24681012/84.ts
 http://latinostream.xyz/live/L20260704/L20260704/748228.ts
 
@@ -45,7 +45,7 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/782159.ts
 
 #EXTINF:-1 tvg-id="C5N.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-C5N.png?raw=true" group-title="Noticias",C5N 
 #EXTVLCOPT:network-caching=1000
-http://45.134.141.161:80/ARG/C5N/index.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/c5n_720.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/782154.ts
 
 
@@ -73,13 +73,16 @@ http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Adult_Swim.stream/playlist.m3u8
 http://138.59.227.20:8000/play/a08d/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="A3Cine.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png" group-title="Cine", A3CINE
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/110725.m3u8
 http://liketv.pro/live/alerua5897/24681012/7415.ts
 
 
 #EXTINF:-1 tvg-id="A3Series.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/250px-Atreseries_2020_logo.svg.png" group-title="Cine", A3SERIES
+http://4ksmart.org/live/016EQF3/P909DZ5/140252.m3u8
 http://liketv.pro/live/alerua5897/24681012/7416.ts
 
 #EXTINF:-1 tvg-id="Antena3.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Antena_3_%282017%29.svg/1280px-Antena_3_%282017%29.svg.png?" group-title="Cine", ANTENA 3 
+http://4ksmart.org/live/016EQF3/P909DZ5/21364.m3u8
 http://liketv.pro/live/alerua5897/24681012/147.ts
 
 
@@ -87,18 +90,19 @@ http://liketv.pro/live/alerua5897/24681012/147.ts
 http://190.93.224.42/AYE/index.m3u8
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://logodownload.org/wp-content/uploads/2020/01/amc-logo-0.png" group-title="Cine",AMC 
+http://4ksmart.org/live/016EQF3/P909DZ5/30644.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/1373.ts
 http://liketv.pro/live/alerua5897/24681012/870573.ts
 
 #EXTINF:-1 tvg-id="AmcSeries.ar" tvg-logo="https://i.postimg.cc/Y0Q4pc7b/Fondo_Oscuro.png" group-title="Cine",AMC Series
+http://190.7.19.197:9000/play/a052/index.m3u8
 http://190.7.19.206:8098/play/a0mt/index.m3u8
-http://158.172.155.130:8000/play/a006/index.m3u8
-http://liketv.pro/live/alerua5897/24681012/870018.ts
 
 
 
 #EXTINF:-1 tvg-id="Animal Planet.cl" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7fd4294a19e2a1b673695231bed11c419fe05c7c/icons/01-AnimalPlanet.png?raw=true" group-title="Documentales",Animal Planet 
 #EXTVLCOPT:network-caching=1000
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/1002.m3u8
 http://181.78.8.199:8000/play/a0by/index.m3u8
 
 
@@ -109,10 +113,10 @@ https://jireh-1-hls-video-ar-isp.dps.live/hls-http://latinostream.xyz:8080/live/
 #EXTINF:-1 tvg-name="Pasiones.ar" tvg-logo="https://lh3.googleusercontent.com/lsm8PId5OnsHOTGvQ3AS9PxnbuQBYX6dTknhFsgetYqsuHRy2GVomf8Aik6JpD5rdWmpuFehzB8P" group-title="Novelas",PASIONES  
 http://go.iptvhn.net:25461/live/5794/57942022/1353.ts
 
-#EXTINF:-1 tvg-id="CMElCanaldelaMusica.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/de/El_Canal_de_la_Musica_2015_Icon.svg/revision/latest/scale-to-width-down/200?cb=20230914124431" group-title="Música",CM El Canal de la Música 
-http://190.7.19.197:232/play/a094/index.m3u8
+#EXTINF:-1 tvg-id="ncuentro.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/de/El_Canal_de_la_Musica_2015_Icon.svg/revision/latest/scale-to-width-down/200?cb=20230914124431" group-title="Música",CM El Canal de la Música 
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/encuentro.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Cinecanal.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-Cinecanal.png?raw=true" group-title="Cine",CineCanal 
+#EXTINF:-1 tvg-id="Cinecanal.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Cine",CineCanal 
 http://181.209.38.115:8000/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-id="CINEMAX.ar" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine",Cinemax 
@@ -129,8 +133,8 @@ http://158.172.155.130:8000/play/a00f/index.m3u8
 http://181.119.177.253:8000/play/a0di/index.m3u8?hls
 http://138.59.227.20:8000/play/a070/index.m3u8?hls
 
-##EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Cine",Ciudad Magazine 
-http://190.7.19.197:9000/play/a04l/index.m3u8
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Cine",Ciudad Magazine 
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ciudadmagazine.stream/playlist.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/748112.ts
 
 #EXTINF:-1 tvg-id="AXN.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-AXN.png?raw=true" group-title="Cine",AXN  
@@ -139,6 +143,7 @@ http://181.115.239.66:8000/play/a00s/index.m3u8
 http://158.172.155.130:8000/play/a0df/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBO.png?raw=true" título del grupo="Cine",HBO 
+http://190.108.83.69:8000/play/a035/index.m3u8
 http://179.1.146.22:8000/play/a0bo/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.uy" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBO2.png?raw=true" título del grupo="Cine",HBO 2 
@@ -146,7 +151,7 @@ https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b_720p/index.m3u8
 http://45.5.117.99:8000/play/a00c/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOFamily.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOFamiliy.png?raw=true" group-title="Cine",HBO Family 
-http://38.210.3.64:8090/play/a0h5/index.m3u8?hls
+http://179.1.146.22:8000/play/a0hp/index.m3u8
 http://45.5.117.99:8000/play/a0l5/index.m3u8
  
 #EXTINF:-1 tvg-id="HBOMundi.ar" tvg-logo="https://www.codice.tv/wp-content/uploads/2022/04/hbo-mundi1.png" group-title="Cine",HBO Mundi 
@@ -184,10 +189,11 @@ http://181.119.215.61:8000/play/a0gy/index.m3u8?hls
 http://go.iptvhn.net:25461/live/5794/57942022/1304.ts
 
 #EXTINF:-1 tvg-name="Golden.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Golden_premier.png/revision/latest?cb=20200422173832" group-title="Cine",GOLDEN PREMIER 
-http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/414507.m3u8
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/903.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/3361.ts
 
 #EXTINF:-1 tvg-id="USANetwork.uy" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/488/CH_LOGO/800/542/0/0/81694330078327.png" group-title="Cine",  USA Network 
+http://181.209.38.115:8000/play/a01f/index.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769830.ts
 
 #EXTINF:-1 tvg-id="Discovery.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/01-Discovery.png?raw=true" group-title="Documentales",Discovery Channel 
@@ -198,30 +204,30 @@ http://200.60.97.100:28888/play/a0ih/index.m3u8
 http://liketv.pro/live/alerua5897/24681012/126764.ts
 
 
-#EXTINF:-1 tvg-id="DISCOVERY TLC.mx" tvg-logo="https://i.postimg.cc/HnhjTpcP/TLC.png" group-title="Documentales",TLC
-http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/534822.m3u8
+#EXTINF:-1 tvg-id="DISCOVERYTLC.mx" tvg-logo="https://i.postimg.cc/HnhjTpcP/TLC.png" group-title="Documentales",TLC
+http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/318629.ts
 http://latinostream.xyz/live/L20260704/L20260704/769241.ts
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://static.cdnlogo.com/logos/d/34/discovery-home-038-health.png" group-title="Documentales",Discovery H&H 🇦🇷 
-http://158.172.155.130:8000/play/a00t/index.m3u8
+http://181.209.37.74:8001/play/a08f/index.m3u8?token=miguel2026
 http://latinostream.xyz/live/L20260704/L20260704/769683.ts
 
 #EXTINF:-1 tvg-id="DiscoveryScience.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Discovery_Science_%282011%29.png/revision/latest?cb=20171215134327" group-title="Documentales",Discovery Science 🇦🇷 
+http://190.7.19.197:9000/play/a04o/index.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769240.ts
-http://138.59.227.20:8000/play/a06p/index.m3u8?hls
-
 
 #EXTINF:-1 tvg-id="DiscoveryTheater.ar" tvg-logo="https://i.imgur.com/T07gvEb.png" group-title="Documentales",Discovery Theater 🇦🇷 
 http://190.7.19.206:8098/play/a0mu/index.m3u8
 
-
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ar" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Documentales",Discovery Turbo 🇦🇷 
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/1018.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769242.ts
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.ar" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Documentales",Discovery World 
 http://go.iptvhn.net:25461/live/5794/57942022/1340.ts
 
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true" group-title="Cocina",El Gourmet 
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769785.ts
 
 
@@ -229,7 +235,7 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/769785.ts
 http://go.iptvhn.net:25461/live/5794/57942022/3352.ts
 
 #EXTINF:-1 tvg-id="DeporTV.ar" tvg-logo="https://i.imgur.com/THk9ARS.png" group-title="Deportes",DeporTV
-http://138.121.113.213:8001/play/a07f
+http://190.7.19.197:9000/play/a05d/index.m3u8
 http://ltv.ddns.net:8080/rs086808/mpZJHKchMB/5188.ts
 
 #EXTINF:-1 tvg-id="DSports.uy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/DirecTVSports2018.png/revision/latest?cb=20180301233804" group-title="Deportes",DSports 1
@@ -237,6 +243,7 @@ http://45.188.229.33:8000/play/a1iw/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/983332.ts
 
 #EXTINF:-1 tvg-id="DSports2.uy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/83/DSports2.png/revision/latest?cb=20221114123734" group-title="Deportes",DSports 2  
+http://190.7.19.206:8098/play/a0qm/index.m3u8
 http://181.209.80.115:8000/play/dsports_2_hd
 
 #EXTINF:-1 tvg-id="DSportsPlus.uy" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTM5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1761895133865" group-title="Deportes",DSports +  
@@ -254,7 +261,7 @@ http://45.188.229.33:8000/play/a1ab/index.m3u8?hls
 http://138.59.227.20:8000/play/a098/index.m3u8?hls
  
 #EXTINF:-1 tvg-id="Espn3.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes",ESPN 3 
-http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ESPN3.stream/playlist.m3u8
+http://181.115.239.66:8000/play/a00o/index.m3u8
 http://181.115.239.66:8000/play/a00o/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/776700.ts
  
@@ -276,21 +283,20 @@ http://191.97.49.82:8001/play/a00c/index.m3u8
 http://181.78.12.119:16123/play/ch20/index.m3u8
  
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium
+http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/192780.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8
-http://45.188.229.33:8000/play/a1di/index.m3u8
-http://181.209.38.115:8000/play/a00f/index.m3u8
- 
+
 
  
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports.png?raw=true" group-title="Deportes",Fox Sports 1 
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/FoxSports1/playlist.m3u8
 http://45.188.229.33:8000/play/a1dh/index.m3u8?hls
+ht
  
 #EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports2.png?raw=true" group-title="Deportes",Fox Sports 2 
  http://45.188.229.33:8000/play/a1ae/index.m3u8?hls
  
 #EXTINF:-1 tvg-id="FoxSports3.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports3.png?raw=true" group-title="Deportes",Fox Sports 3 
-http://cdn-zapster-ros.trapemn.tv:1935/CD_LATAMfg127/FoxSports3/playlist.m3u8
+http://190.7.19.206:8098/play/a0mo/index.m3u8
 http://138.59.227.20:8000/play/a06y/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-TyC.png?raw=true" group-title="Deportes",TyC Sports 
@@ -301,7 +307,7 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes",TNT Sports Premium 🇦🇷
 http://190.7.19.197:9000/play/a037/index.m3u8
 http://138.59.227.20:8000/play/a06z/index.m3u8?hls
-http://190.128.214.127:64333/play/a03c/index.m3u8
+
 
  
 #EXTINF:-1 tvg-id="ElGarage.ar" tvg-logo="https://i.imgur.com/FqFxog1.png" group-title="Automovilismo",Garage TV 
@@ -311,7 +317,8 @@ http://latinostream.xyz/live/L20260704/L20260704/769784.ts
  
 
  
-#EXTINF:-1 tvg-id="HGTV.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/02/HGTV_2015_azul.svg/revision/latest/scale-to-width-down/300?cb=20210817060747&path-prefix=es" group-title="Documentales",HGTV 
+#EXTINF:-1 tvg-id="HGTV.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/02/HGTV_2015_azul.svg/revision/latest/scale-to-width-down/300?cb=20210817060747&path-prefix=es" group-title="Documentales",HGTV
+http://190.7.19.197:9000/play/a04n/index.m3u8
 http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/318631.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769684.ts
  
@@ -319,7 +326,7 @@ http://latinostream.xyz/live/L20260704/L20260704/769684.ts
 http://go.iptvhn.net:25461/live/5794/57942022/1349.ts
 
 #EXTINF:-1 tvg-id="History2.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/01-History2.png?raw=true" group-title="Documentales",History 2 
-http://138.59.227.20:8000/play/a06n/index.m3u8?hls
+http://190.7.19.197:9000/play/a019/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769685.ts
 
  
@@ -332,10 +339,6 @@ http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/128810.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/983742.ts
 
 
-#EXTINF:-1 tvg-id="QuieroMusica.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2f/Quiero_Musica_en_mi_idioma.png/revision/latest?cb=20210525000156&path-prefix=es" group-title="Música",Quiero Música 
-http://158.172.155.130:8000/play/a00a/index.m3u8
- 
-
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/Sony_Channel_2023.png/revision/latest?cb=20230828233601&path-prefix=es" group-title="Cine",Sony Channel 
 http://190.7.19.197:9000/play/a01g/index.m3u8
 http://45.188.229.33:8000/play/a1ah/index.m3u8?hls
@@ -347,20 +350,19 @@ http://liketv.pro/live/alerua5897/24681012/870640.ts
  
  
 #EXTINF:-1 tvg-id="Space.ar" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png" group-title="Cine",Space 
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/SpaceHD.stream/playlist.m3u8
+http://190.7.19.206:8098/play/a0mr/index.m3u8
 http://158.172.155.130:8000/play/a00o/index.m3u8
 http://latinostream.xyz/live/L20260704/L20260704/769260.ts
  
 #EXTINF:-1 tvg-id="StarChannel.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StarChannel.png?raw=true" group-title="General",Star Channel 
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Starchannel.stream/playlist.m3u8
-http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/950.m3u8
-http://138.59.227.20:8000/play/a087/index.m3u8?hls 
+http://go.iptvhn.net:25461/live/5794/57942022/1292.ts
+
 
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Telemax.png?raw=true" group-title="Argentina",Telemax 
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
-#EXTINF:-1 tvg-id="TNT.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-TNT.png?raw=true" título del grupo="Cine",TNT
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TNTHD.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TNTSeries.mx" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-TNT.png?raw=true" título del grupo="Cine",TNT
+http://go.iptvhn.net:25461/live/5794/57942022/1346.ts
 http://138.59.227.20:8000/play/a08b/index.m3u8?hls
 http://181.209.80.115:8000/play/tnt_hd
 
@@ -431,6 +433,8 @@ http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/5105.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/2509.ts
 http://liketv.pro/live/alerua5897/24681012/17404.ts
 
+#EXTINF:-1 tvg-id="CanalUnivisionTLNovelas.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/Logo_Univision_2019.svg" group-title="Telenovelas",Univision Tlnovelas
+http://go.iptvhn.net:25461/live/5794/57942022/2631.ts
 
 #EXTINF:-1 tvg-id="LasEstrellas.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/263/CH_LOGO/800/542/0/0/17581646072235.png" group-title="Novelas", Las estrellas
 http://go.iptvhn.net:25461/live/5794/57942022/1833.ts
