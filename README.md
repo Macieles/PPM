@@ -2,7 +2,7 @@
 #EXTM3U  url-tvg="https://www.open-epg.com/generate/4faKcAGZ25.xml.gz"
 
 #EXTINF:-1 tvg-id="LaNacion.uy" tvg-logo="https://i.imgur.com/Gj1kqH5.png"  group-title="Noticias",LN+ 
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/LaNacionPlusHD.stream/playlist.m3u8
+http://lotv.plus:80/play/tPApH_2y8rfTM5JTOBjBg2LpEa-1pXbJFz4yOFcEKOTvrVJC4lPN2kxcRbyA66hz/ts
 http://latinostream.xyz/live/L20260704/L20260704/782150.ts
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://88producciones.com.ar/wp-content/uploads/2021/07/88Prensa_logos-TVPublica2.png" group-title="Argentina",TV Pública 
@@ -82,7 +82,7 @@ http://4ksmart.org/live/016EQF3/P909DZ5/140252.m3u8
 http://liketv.pro/live/alerua5897/24681012/7416.ts
 
 #EXTINF:-1 tvg-id="Antena3.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Antena_3_%282017%29.svg/1280px-Antena_3_%282017%29.svg.png?" group-title="Cine", ANTENA 3 
-http://4ksmart.org/live/016EQF3/P909DZ5/21364.m3u8
+http://4ksmart.org/live/16D5A74565BBB/2C05C10C858C75C/21364.m3u8
 http://liketv.pro/live/alerua5897/24681012/147.ts
 
 
@@ -90,7 +90,6 @@ http://liketv.pro/live/alerua5897/24681012/147.ts
 http://190.93.224.42/AYE/index.m3u8
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://logodownload.org/wp-content/uploads/2020/01/amc-logo-0.png" group-title="Cine",AMC 
-http://4ksmart.org/live/016EQF3/P909DZ5/30644.m3u8
 http://go.iptvhn.net:25461/live/5794/57942022/1373.ts
 http://liketv.pro/live/alerua5897/24681012/870573.ts
 
@@ -146,7 +145,8 @@ http://158.172.155.130:8000/play/a0df/index.m3u8
 http://190.108.83.69:8000/play/a035/index.m3u8
 http://179.1.146.22:8000/play/a0bo/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO2.uy" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBO2.png?raw=true" título del grupo="Cine",HBO 2 
+#EXTINF:-1 tvg-id="CanalHBO2Latinoamerica.cl" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBO2.png?raw=true" título del grupo="Cine",HBO 2 
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b_720p/index.m3u8
 http://45.5.117.99:8000/play/a00c/index.m3u8
 
@@ -156,7 +156,6 @@ http://45.5.117.99:8000/play/a0l5/index.m3u8
  
 #EXTINF:-1 tvg-id="HBOMundi.ar" tvg-logo="https://www.codice.tv/wp-content/uploads/2022/04/hbo-mundi1.png" group-title="Cine",HBO Mundi 
 http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTE5IExBVDogSEJPIE11bmRp&t=p&f=.m3u8
-http://latinostream.xyz:8080/live/L20260704/L20260704/769183.ts
  
 #EXTINF:-1 tvg-id="HBOPlus.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-HBOPlus.png?raw=true" título del grupo="Cine",HBO Plus
 http://go.iptvhn.net:25461/live/5794/57942022/1289.ts
