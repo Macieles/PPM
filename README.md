@@ -339,8 +339,9 @@ http://latinostream.xyz/live/L20260704/L20260704/983742.ts
 
 
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/Sony_Channel_2023.png/revision/latest?cb=20230828233601&path-prefix=es" group-title="Cine",Sony Channel 
+http://181.209.38.115:8000/play/a016/index.m3u8
 http://190.7.19.197:9000/play/a01g/index.m3u8
-http://45.188.229.33:8000/play/a1ah/index.m3u8?hls
+
  
 #EXTINF:-1 tvg-id="SonyMovies.uy" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/Sony_Movies_2019_DOG.png/revision/latest/scale-to-width-down/250?cb=20190917082944" group-title="Cine",Sony Movies 
 http://190.7.19.197:9000/play/a01i/index.m3u8
