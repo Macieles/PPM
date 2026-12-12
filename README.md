@@ -50,7 +50,7 @@ http://latinostream.xyz/live/L20260704/L20260704/782154.ts
 
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Telefe.png?raw=true" group-title="Argentina",Telefe HD 
-http://190.7.19.197:9000/play/a059/index.m3u8
+http://138.121.114.91:8001/play/a08a/index.m3u8
 http://45.188.229.33:8000/play/a1dm/index.m3u8?hls
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
@@ -288,11 +288,12 @@ http://181.209.38.115:8000/play/a00f/index.m3u8
 
  
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports.png?raw=true" group-title="Deportes",Fox Sports 1 
+http://190.7.19.206:8098/play/a0nw/index.m3u8
 http://45.188.229.33:8000/play/a1dh/index.m3u8?hls
-ht
+
  
 #EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports2.png?raw=true" group-title="Deportes",Fox Sports 2 
- http://45.188.229.33:8000/play/a1ae/index.m3u8?hls
+http://45.188.229.33:8000/play/a1ae/index.m3u8?hls
  
 #EXTINF:-1 tvg-id="FoxSports3.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-FoxSports3.png?raw=true" group-title="Deportes",Fox Sports 3 
 http://190.7.19.206:8098/play/a0mo/index.m3u8
@@ -304,6 +305,7 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes",TNT Sports Premium 🇦🇷
+http://45.88.138.21/live/Pancholo1704/9526153228/639280.m3u8
 http://190.7.19.197:9000/play/a037/index.m3u8
 http://138.59.227.20:8000/play/a06z/index.m3u8?hls
 
@@ -436,6 +438,7 @@ http://go.iptvhn.net:25461/live/5794/57942022/2509.ts
 http://liketv.pro/live/alerua5897/24681012/17404.ts
 
 #EXTINF:-1 tvg-id="CanalUnivisionTLNovelas.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/Logo_Univision_2019.svg" group-title="Telenovelas",Univision Tlnovelas
+http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/564223.ts
 http://go.iptvhn.net:25461/live/5794/57942022/2631.ts
 
 #EXTINF:-1 tvg-id="LasEstrellas.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/263/CH_LOGO/800/542/0/0/17581646072235.png" group-title="Novelas", Las estrellas
