@@ -438,8 +438,9 @@ http://go.iptvhn.net:25461/live/5794/57942022/2509.ts
 http://liketv.pro/live/alerua5897/24681012/17404.ts
 
 #EXTINF:-1 tvg-id="CanalUnivisionTLNovelas.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/Logo_Univision_2019.svg" group-title="Telenovelas",Univision Tlnovelas
-http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/564223.ts
 http://go.iptvhn.net:25461/live/5794/57942022/2631.ts
+http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/564223.ts
+
 
 #EXTINF:-1 tvg-id="LasEstrellas.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/263/CH_LOGO/800/542/0/0/17581646072235.png" group-title="Novelas", Las estrellas
 http://go.iptvhn.net:25461/live/5794/57942022/1833.ts
