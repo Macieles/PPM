@@ -50,10 +50,9 @@ http://latinostream.xyz/live/L20260704/L20260704/782154.ts
 
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-Telefe.png?raw=true" group-title="Argentina",Telefe HD 
+http://181.209.38.115:8000/play/a00p/index.m3u8
 http://45.188.229.33:8000/play/a1cl/index.m3u8
 http://45.188.229.33:8000/play/a1dm/index.m3u8?hls
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-
 
 
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true" group-title="Noticias",Canal 26 
@@ -282,6 +281,7 @@ http://191.97.49.82:8001/play/a00c/index.m3u8
 http://181.78.12.119:16123/play/ch20/index.m3u8
  
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium
+http://181.209.38.115:8000/play/a00f/index.m3u8
 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/192780.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8
 
