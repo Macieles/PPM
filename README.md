@@ -83,7 +83,7 @@ http://4ksmart.org/live/016EQF3/P909DZ5/140252.m3u8
 http://liketv.pro/live/alerua5897/24681012/7416.ts
 
 #EXTINF:-1 tvg-id="Antena3.uy" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Antena_3_%282017%29.svg/1280px-Antena_3_%282017%29.svg.png?" group-title="Cine", ANTENA 3 
-http://4ksmart.org/live/16D5A74565BBB/2C05C10C858C75C/21364.m3u8
+http://superxlatino.com:8880/live/Maria98/aq48ynRj5vGv/570992.ts
 http://liketv.pro/live/alerua5897/24681012/147.ts
 
 
@@ -221,6 +221,7 @@ http://latinostream.xyz:8080/live/L20260704/L20260704/769240.ts
 http://190.7.19.206:8098/play/a0mu/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ar" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Documentales",Discovery Turbo 🇦🇷 
+http://45.88.138.21/live/Pancholo1704/9526153228/184369.m3u8
 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/1018.m3u8
 http://latinostream.xyz:8080/live/L20260704/L20260704/769242.ts
 
