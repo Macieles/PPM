@@ -106,10 +106,9 @@ http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/1002.m3u8
 http://181.78.8.199:8000/play/a0by/index.m3u8
 
 
-#EXTINF:-1 tvg-id="BravoTV.ar" tvg-logo="https://mediakit.perfil.com/img/logo-bravo-tv.png" group-title="General",Bravo TV 🇦🇷 
+#EXTINF:-1 tvg-id="telesol.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Telesol_San_Juan_%28Logo_2020%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="General",Telesol 
 #EXTVLCOPT:network-caching=1000
-https://jireh-1-hls-video-ar-isp.dps.live/hls
-http://latinostream.xyz:8080/live/L20260704/L20260704/747849.ts
+https://cdn1.tvlin.net/open/telesol/chunks.m3u8?nimblesessionid=94455691
 
 #EXTINF:-1 tvg-name="Pasiones.ar" tvg-logo="https://lh3.googleusercontent.com/lsm8PId5OnsHOTGvQ3AS9PxnbuQBYX6dTknhFsgetYqsuHRy2GVomf8Aik6JpD5rdWmpuFehzB8P" group-title="Novelas",PASIONES  
 http://go.iptvhn.net:25461/live/5794/57942022/1353.ts
