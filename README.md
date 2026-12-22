@@ -108,7 +108,7 @@ http://181.78.8.199:8000/play/a0by/index.m3u8
 
 #EXTINF:-1 tvg-id="telesol.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Telesol_San_Juan_%28Logo_2020%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="General",Telesol 
 #EXTVLCOPT:network-caching=1000
-https://cdn1.tvlin.net/open/telesol/chunks.m3u8?nimblesessionid=94455691
+https://cdn1.tvlin.net/open/telesol/l_4372_1028820280_2114.ts?nimblesessionid=94456208
 
 #EXTINF:-1 tvg-name="Pasiones.ar" tvg-logo="https://lh3.googleusercontent.com/lsm8PId5OnsHOTGvQ3AS9PxnbuQBYX6dTknhFsgetYqsuHRy2GVomf8Aik6JpD5rdWmpuFehzB8P" group-title="Novelas",PASIONES  
 http://go.iptvhn.net:25461/live/5794/57942022/1353.ts
