@@ -13,6 +13,7 @@ http://177.53.153.207:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-A24.png?raw=true" group-title="Noticias",A24 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
+https://nameless-resonance-f644.javimarki.workers.dev/7
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090589&extension=ts
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&extension=ts
 
@@ -20,6 +21,7 @@ http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&exte
 #EXTINF:-1 tvg-id="America.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/02-America.png?raw=true" tvg-country="AR" group-title="Argentina",América TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=4000
+http://190.7.19.197:9000/play/a03b/index.m3u8
 http://190.7.19.206:8098/play/a0ou/index.m3u8
 http://45.188.229.33:8000/play/a1a4/index.m3u8?hls
 
@@ -64,6 +66,9 @@ http://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina",NetTV
 https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CINE.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Cine",CINEAR
+http://200.50.155.180:8010/play/a0h12/index.m3u8
+
 #EXTINF:-1 tvg-id="HolaTV.ar" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%C2%A1HOLA%21TVlogo.jpg/1920px-%C2%A1HOLA%21TVlogo.jpg?" título del grupo="General",Hola TV 
 http://go.iptvhn.net:25461/live/5794/57942022/1271.ts
 http://latinostream.xyz:8080/live/L20260704/L20260704/751993.ts
@@ -106,9 +111,9 @@ http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/1002.m3u8
 http://181.78.8.199:8000/play/a0by/index.m3u8
 
 
-#EXTINF:-1 tvg-id="telesol.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/Telesol_San_Juan_%28Logo_2020%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="General",Telesol 
+#EXTINF:-1 tvg-id="Canal4.ar" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Canal_4_San_Juan_%28Logo_2025%29.png/330px-Canal_4_San_Juan_%28Logo_2025%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="General",Canal 4
 #EXTVLCOPT:network-caching=1000
-https://cdn1.tvlin.net/open/telesol/playlist.m3u8
+https://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w67306194.m3u8
 
 #EXTINF:-1 tvg-name="Pasiones.ar" tvg-logo="https://lh3.googleusercontent.com/lsm8PId5OnsHOTGvQ3AS9PxnbuQBYX6dTknhFsgetYqsuHRy2GVomf8Aik6JpD5rdWmpuFehzB8P" group-title="Novelas",PASIONES  
 http://go.iptvhn.net:25461/live/5794/57942022/1353.ts
@@ -285,8 +290,9 @@ http://181.78.12.119:16123/play/ch20/index.m3u8
  
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="Deportes",ESPN Premium
 http://181.209.38.115:8000/play/a00f/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 http://ltv.ddns.net:8080/live/rs086808/mpZJHKchMB/192780.m3u8
-http://181.209.38.115:8000/play/a00f/index.m3u8
+
 
 
  
@@ -423,8 +429,9 @@ http://liketv.pro:8080/live/alerua5897/24681012/870584.ts
 
  
 #EXTINF:-1 tvg-id="Volver.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/e5e262a0a5e42c025e296159e95fe0c45afad7c2/icons/05-Volver.png?raw=true" group-title="Argentina",Volver 
+http://200.50.155.180:8010/play/a0h0l/index.m3u8
 http://190.7.19.197:9000/play/a048/index.m3u8
-http://138.59.227.20:8000/play/a066/index.m3u8
+
 
 
 #EXTINF:-1 tvg-id="Warner.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7fd4294a19e2a1b673695231bed11c419fe05c7c/icons/05-Warner.png?raw=true" group-title="General",Warner Channel
